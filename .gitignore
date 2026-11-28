@@ -17,3 +17,8 @@ backend/src/main/resources/application-local.properties
 # Sistema
 .DS_Store
 Thumbs.db
+
+**/target/
+**/build/
+**/application-local.properties
+nbproject/private/
