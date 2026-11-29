@@ -6,34 +6,57 @@
     "n1": {
       "texto": "Llueve a cántaros. Al volver a casa oyes un maullido debajo de un coche: un gatito empapado te mira temblando.",
       "opciones": [
-        { "texto": "Acercarte despacio y cogerlo", "siguiente": "n2a" },
-        { "texto": "Dejarle un poco de comida y esperar", "siguiente": "n2b" }
+        {
+          "texto": "Acercarte despacio y cogerlo",
+          "siguiente": "n2a"
+        },
+        {
+          "texto": "Dejarle un poco de comida y esperar",
+          "siguiente": "n2b"
+        }
       ]
     },
     "n2a": {
       "texto": "El gatito se deja coger y se acurruca en tu chaqueta. Ya en casa, está helado y sucio.",
       "opciones": [
-        { "texto": "Secarlo con una toalla", "siguiente": "n3", "efecto": { "higiene": 20, "animo": 10 }, "decision": "abrigar" },
-        { "texto": "Darle de comer primero", "siguiente": "n3", "efecto": { "hambre": -20, "animo": 5 }, "decision": "alimentar" }
+        {
+          "texto": "Secarlo con una toalla",
+          "siguiente": "n3",
+          "decision": "abrigar"
+        },
+        {
+          "texto": "Darle de comer primero",
+          "siguiente": "n3",
+          "decision": "alimentar"
+        }
       ]
     },
     "n2b": {
       "texto": "El gatito duda, pero al cabo de un rato se acerca a comer y te sigue hasta el portal.",
       "opciones": [
-        { "texto": "Subirlo a casa", "siguiente": "n3", "efecto": { "hambre": -15, "animo": 10 }, "decision": "esperar" }
+        {
+          "texto": "Subirlo a casa",
+          "siguiente": "n3",
+          "decision": "esperar"
+        }
       ]
     },
     "n3": {
       "texto": "Por fin está tranquilo y dormido en una manta. Necesita un nombre.",
       "nombrar_mascota": true,
       "opciones": [
-        { "texto": "Continuar", "siguiente": "fin" }
+        {
+          "texto": "Continuar",
+          "siguiente": "fin"
+        }
       ]
     },
     "fin": {
-      "texto": "Capítulo completado. Has ganado 10 monedas para cuidar de tu nuevo amigo.",
+      "texto": "Capítulo completado. Has ganado 20 monedas para cuidar de tu nuevo amigo.",
       "final": true,
-      "recompensa": { "monedas": 10 }
+      "recompensa": {
+        "monedas": 20
+      }
     }
   }
 }
