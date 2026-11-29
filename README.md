@@ -116,7 +116,6 @@ Cada capítulo es un conjunto de **nodos**. Cada nodo tiene un `texto` y una lis
 | `inicio` | Id del primer nodo |
 | `nodos.<id>.texto` | Texto que se muestra |
 | `opciones[].siguiente` | Id del nodo al que lleva la opción |
-| `opciones[].efecto` | Cambios en la mascota (`hambre`, `higiene`, `animo`) |
 | `opciones[].decision` | Se guarda en `progreso_historia.decision` |
 | `nombrar_mascota` | `true` si en ese nodo el jugador pone nombre al gato |
 | `final` / `recompensa` | Nodo final del capítulo y monedas que se ganan |
