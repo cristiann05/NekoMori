@@ -96,6 +96,7 @@
         android:id="@+id/btnAlimentar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:minHeight="48dp"
         android:text="Alimentar"
         android:layout_marginTop="16dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -105,15 +106,17 @@
         android:id="@+id/btnLimpiar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:minHeight="48dp"
         android:text="Limpiar"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toEndOf="@id/btnAlimentar"
-        app:layout_constraintEnd_toStartOf="@id/btnJugar" />
+        app:layout_constraintEnd_toStartOf="@id/btnAcariciar" />
     <Button
-        android:id="@+id/btnJugar"
+        android:id="@+id/btnAcariciar"
         android:layout_width="0dp"
         android:layout_height="wrap_content"
-        android:text="Jugar"
+        android:minHeight="48dp"
+        android:text="Acariciar"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toEndOf="@id/btnLimpiar"
         app:layout_constraintEnd_toEndOf="parent" />

@@ -1,16 +1,16 @@
 package es.nekomori
 
-/** Estado del gato. Mismos campos que la tabla `mascota` (valores 0-100). */
+/**
+ * Estado de la mascota tal como lo devuelve la API (GET /api/mascota).
+ * Solo guarda datos: las reglas (límites 0-100, desgaste, recompensas)
+ * viven en MascotaService del backend.
+ *  - hambre: 0 = saciado, 100 = hambriento
+ *  - higiene y ánimo: 100 = mejor estado
+ */
 data class Mascota(
-    var nombre: String,
-    var hambre: Int = 50,   // 0 = saciado, 100 = hambriento
-    var higiene: Int = 50,
-    var animo: Int = 50,
-    var monedas: Int = 0
-) {
-    private fun lim(v: Int) = v.coerceIn(0, 100)
-
-    fun alimentar(reduccion: Int) { hambre = lim(hambre - reduccion) }
-    fun limpiar(aumento: Int) { higiene = lim(higiene + aumento) }
-    fun jugar(aumento: Int) { animo = lim(animo + aumento) }
-}
+    val nombre: String,
+    val hambre: Int,
+    val higiene: Int,
+    val animo: Int,
+    val monedas: Int
+)
