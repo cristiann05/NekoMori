@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/mascotaFragment"
+        android:icon="@android:drawable/ic_menu_gallery"
+        android:title="Mascota" />
+    <item android:id="@+id/historiaFragment"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Historia" />
+    <item android:id="@+id/tiendaFragment"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Tienda" />
+    <item android:id="@+id/protectorasFragment"
+        android:icon="@android:drawable/ic_menu_mylocation"
+        android:title="Protectoras" />
+    <item android:id="@+id/ajustesFragment"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Ajustes" />
+</menu>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mascotaFragment">
+
+    <fragment android:id="@+id/mascotaFragment"
+        android:name="es.nekomori.MascotaFragment"
+        android:label="Mascota"
+        tools:layout="@layout/fragment_mascota" />
+    <fragment android:id="@+id/historiaFragment"
+        android:name="es.nekomori.HistoriaFragment"
+        android:label="Historia"
+        tools:layout="@layout/fragment_historia" />
+    <fragment android:id="@+id/tiendaFragment"
+        android:name="es.nekomori.TiendaFragment"
+        android:label="Tienda"
+        tools:layout="@layout/fragment_tienda" />
+    <fragment android:id="@+id/protectorasFragment"
+        android:name="es.nekomori.ProtectorasFragment"
+        android:label="Protectoras"
+        tools:layout="@layout/fragment_protectoras" />
+    <fragment android:id="@+id/ajustesFragment"
+        android:name="es.nekomori.AjustesFragment"
+        android:label="Ajustes"
+        tools:layout="@layout/fragment_ajustes" />
+</navigation>
